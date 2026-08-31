@@ -3,12 +3,12 @@
         "title": "崩坏：星穹铁道",
         "class_name": "UnityWndClass",
         "rect": [
-            0,
-            0,
-            2880,
-            1920
+            478,
+            384,
+            2402,
+            1524
         ],
-        "width": 2880,
-        "height": 1920
+        "width": 1924,
+        "height": 1140
     }
 }

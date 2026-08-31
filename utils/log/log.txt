@@ -10949,3 +10949,361 @@
 20260831 15:23:10 |INFO| 找到主窗口:
 20260831 15:23:10 |INFO|   标题: {main_window_info['title']}
 20260831 15:23:10 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:22:16 |INFO| 找到主窗口:
+20260831 17:22:16 |INFO|   标题: {main_window_info['title']}
+20260831 17:22:16 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:22:19 |INFO| 找到主窗口:
+20260831 17:22:19 |INFO|   标题: {main_window_info['title']}
+20260831 17:22:19 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:22:21 |INFO| 找到主窗口:
+20260831 17:22:21 |INFO|   标题: {main_window_info['title']}
+20260831 17:22:21 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:23:43 |INFO| 找到主窗口:
+20260831 17:23:43 |INFO|   标题: {main_window_info['title']}
+20260831 17:23:43 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:23:45 |INFO| 找到主窗口:
+20260831 17:23:45 |INFO|   标题: {main_window_info['title']}
+20260831 17:23:45 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:25:37 |INFO| 找到主窗口:
+20260831 17:25:37 |INFO|   标题: {main_window_info['title']}
+20260831 17:25:37 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:25:39 |INFO| 找到目标的位置(2554, 204)
+20260831 17:25:39 |INFO| 找到主窗口:
+20260831 17:25:39 |INFO|   标题: {main_window_info['title']}
+20260831 17:25:39 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:25:41 |INFO| 找到主窗口:
+20260831 17:25:41 |INFO|   标题: {main_window_info['title']}
+20260831 17:25:41 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:25:42 |INFO| 找到目标的位置(2319, 546)
+20260831 17:25:42 |INFO| 找到主窗口:
+20260831 17:25:42 |INFO|   标题: {main_window_info['title']}
+20260831 17:25:42 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:25:44 |INFO| 找到主窗口:
+20260831 17:25:44 |INFO|   标题: {main_window_info['title']}
+20260831 17:25:44 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:25:44 |INFO| 找到主窗口:
+20260831 17:25:44 |INFO|   标题: {main_window_info['title']}
+20260831 17:25:44 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:25:46 |INFO| 找到主窗口:
+20260831 17:25:46 |INFO|   标题: {main_window_info['title']}
+20260831 17:25:46 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:25:47 |INFO| 找到目标的位置(2623, 256)
+20260831 17:26:04 |INFO| 找到主窗口:
+20260831 17:26:04 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:04 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:06 |INFO| 找到目标的位置(2554, 204)
+20260831 17:26:06 |INFO| 找到主窗口:
+20260831 17:26:06 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:06 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:08 |INFO| 找到主窗口:
+20260831 17:26:08 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:08 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:10 |INFO| 找到目标的位置(2283, 797)
+20260831 17:26:10 |INFO| 找到主窗口:
+20260831 17:26:10 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:10 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:12 |INFO| 找到目标的位置(2283, 797)
+20260831 17:26:12 |INFO| 找到主窗口:
+20260831 17:26:12 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:12 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:14 |INFO| 找到主窗口:
+20260831 17:26:14 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:14 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:16 |INFO| 找到目标的位置(1740, 1661)
+20260831 17:26:16 |INFO| 找到主窗口:
+20260831 17:26:16 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:16 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:18 |INFO| 找到主窗口:
+20260831 17:26:18 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:18 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:19 |INFO| 找到目标的位置(1711, 1192)
+20260831 17:26:19 |INFO| 找到主窗口:
+20260831 17:26:19 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:19 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:21 |INFO| 找到主窗口:
+20260831 17:26:21 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:21 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:23 |INFO| 找到主窗口:
+20260831 17:26:23 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:23 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:24 |INFO| 找到目标的位置(1447, 317)
+20260831 17:26:24 |INFO| 找到主窗口:
+20260831 17:26:24 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:24 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:25 |INFO| 找到目标的位置(1447, 317)
+20260831 17:26:25 |INFO| 找到主窗口:
+20260831 17:26:25 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:25 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:27 |INFO| 找到目标的位置(2623, 256)
+20260831 17:26:27 |INFO| 找到主窗口:
+20260831 17:26:27 |INFO|   标题: {main_window_info['title']}
+20260831 17:26:27 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:26:29 |INFO| 找到目标的位置(2622, 253)
+20260831 17:27:06 |INFO| 找到主窗口:
+20260831 17:27:06 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:06 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:07 |INFO| 找到目标的位置(2554, 204)
+20260831 17:27:07 |INFO| 找到主窗口:
+20260831 17:27:07 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:07 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:10 |INFO| 找到主窗口:
+20260831 17:27:10 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:10 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:12 |INFO| 找到目标的位置(2283, 797)
+20260831 17:27:12 |INFO| 找到主窗口:
+20260831 17:27:12 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:12 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:14 |INFO| 找到目标的位置(2283, 797)
+20260831 17:27:14 |INFO| 找到主窗口:
+20260831 17:27:14 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:14 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:16 |INFO| 找到主窗口:
+20260831 17:27:16 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:16 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:17 |INFO| 找到目标的位置(1740, 1661)
+20260831 17:27:18 |INFO| 找到主窗口:
+20260831 17:27:18 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:18 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:20 |INFO| 找到主窗口:
+20260831 17:27:20 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:20 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:21 |INFO| 找到目标的位置(1711, 1192)
+20260831 17:27:21 |INFO| 找到主窗口:
+20260831 17:27:21 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:21 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:23 |INFO| 找到主窗口:
+20260831 17:27:23 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:23 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:25 |INFO| 找到主窗口:
+20260831 17:27:25 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:25 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:26 |INFO| 找到目标的位置(1447, 317)
+20260831 17:27:26 |INFO| 找到主窗口:
+20260831 17:27:26 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:26 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:27 |INFO| 找到目标的位置(1447, 317)
+20260831 17:27:27 |INFO| 找到主窗口:
+20260831 17:27:27 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:27 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:29 |INFO| 找到目标的位置(2623, 256)
+20260831 17:27:29 |INFO| 找到主窗口:
+20260831 17:27:29 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:29 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:31 |INFO| 找到目标的位置(2622, 249)
+20260831 17:27:44 |INFO| 找到主窗口:
+20260831 17:27:44 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:44 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:46 |INFO| 找到目标的位置(2554, 204)
+20260831 17:27:46 |INFO| 找到主窗口:
+20260831 17:27:46 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:46 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:48 |INFO| 找到主窗口:
+20260831 17:27:48 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:48 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:50 |INFO| 找到目标的位置(2633, 896)
+20260831 17:27:50 |INFO| 找到主窗口:
+20260831 17:27:50 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:50 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:52 |INFO| 找到主窗口:
+20260831 17:27:52 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:52 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:54 |INFO| 找到目标的位置(2494, 984)
+20260831 17:27:55 |INFO| 找到主窗口:
+20260831 17:27:55 |INFO|   标题: {main_window_info['title']}
+20260831 17:27:55 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:27:56 |INFO| 找到目标的位置(2623, 201)
+20260831 17:29:31 |INFO| 找到主窗口:
+20260831 17:29:31 |INFO|   标题: {main_window_info['title']}
+20260831 17:29:31 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:29:34 |INFO| 找到主窗口:
+20260831 17:29:34 |INFO|   标题: {main_window_info['title']}
+20260831 17:29:34 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:30:22 |INFO| 找到主窗口:
+20260831 17:30:22 |INFO|   标题: {main_window_info['title']}
+20260831 17:30:22 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:30:24 |INFO| 找到主窗口:
+20260831 17:30:24 |INFO|   标题: {main_window_info['title']}
+20260831 17:30:24 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:30:27 |INFO| 找到主窗口:
+20260831 17:30:27 |INFO|   标题: {main_window_info['title']}
+20260831 17:30:27 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:30:59 |INFO| 找到主窗口:
+20260831 17:30:59 |INFO|   标题: {main_window_info['title']}
+20260831 17:30:59 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:01 |INFO| 找到目标的位置(2718, 72)
+20260831 17:31:01 |INFO| 找到主窗口:
+20260831 17:31:01 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:01 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:03 |INFO| 找到主窗口:
+20260831 17:31:03 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:03 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:05 |INFO| 找到目标的位置(2446, 462)
+20260831 17:31:05 |INFO| 找到主窗口:
+20260831 17:31:05 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:05 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:06 |INFO| 找到主窗口:
+20260831 17:31:06 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:06 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:07 |INFO| 找到主窗口:
+20260831 17:31:07 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:07 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:08 |INFO| 找到主窗口:
+20260831 17:31:08 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:08 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:09 |INFO| 找到目标的位置(2792, 131)
+20260831 17:31:33 |INFO| 找到主窗口:
+20260831 17:31:33 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:33 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:35 |INFO| 找到目标的位置(2718, 72)
+20260831 17:31:35 |INFO| 找到主窗口:
+20260831 17:31:35 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:35 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:37 |INFO| 找到主窗口:
+20260831 17:31:37 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:37 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:39 |INFO| 找到目标的位置(2803, 860)
+20260831 17:31:39 |INFO| 找到主窗口:
+20260831 17:31:39 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:39 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:41 |INFO| 找到主窗口:
+20260831 17:31:41 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:41 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:43 |INFO| 找到目标的位置(2648, 963)
+20260831 17:31:44 |INFO| 找到主窗口:
+20260831 17:31:44 |INFO|   标题: {main_window_info['title']}
+20260831 17:31:44 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:31:46 |INFO| 找到目标的位置(2792, 69)
+20260831 17:32:02 |INFO| 找到主窗口:
+20260831 17:32:02 |INFO|   标题: {main_window_info['title']}
+20260831 17:32:02 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:32:05 |INFO| 找到主窗口:
+20260831 17:32:05 |INFO|   标题: {main_window_info['title']}
+20260831 17:32:05 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 17:32:07 |INFO| 找到主窗口:
+20260831 17:32:07 |INFO|   标题: {main_window_info['title']}
+20260831 17:32:07 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:46:45 |INFO| 找到主窗口:
+20260831 19:46:45 |INFO|   标题: {main_window_info['title']}
+20260831 19:46:45 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:46:46 |INFO| 找到主窗口:
+20260831 19:46:46 |INFO|   标题: {main_window_info['title']}
+20260831 19:46:46 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:46:48 |INFO| 找到主窗口:
+20260831 19:46:48 |INFO|   标题: {main_window_info['title']}
+20260831 19:46:48 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:46:49 |INFO| 找到主窗口:
+20260831 19:46:49 |INFO|   标题: {main_window_info['title']}
+20260831 19:46:49 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:46:50 |INFO| 找到主窗口:
+20260831 19:46:50 |INFO|   标题: {main_window_info['title']}
+20260831 19:46:50 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:46:52 |INFO| 找到主窗口:
+20260831 19:46:52 |INFO|   标题: {main_window_info['title']}
+20260831 19:46:52 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:46:54 |INFO| 找到主窗口:
+20260831 19:46:54 |INFO|   标题: {main_window_info['title']}
+20260831 19:46:54 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:46:58 |INFO| 找到主窗口:
+20260831 19:46:58 |INFO|   标题: {main_window_info['title']}
+20260831 19:46:58 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:01 |INFO| 找到主窗口:
+20260831 19:47:01 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:01 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:05 |INFO| 找到主窗口:
+20260831 19:47:05 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:05 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:09 |INFO| 找到主窗口:
+20260831 19:47:09 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:09 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:13 |INFO| 找到主窗口:
+20260831 19:47:13 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:13 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:17 |INFO| 找到主窗口:
+20260831 19:47:17 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:17 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:22 |INFO| 找到主窗口:
+20260831 19:47:22 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:22 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:27 |INFO| 找到主窗口:
+20260831 19:47:27 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:27 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:32 |INFO| 找到主窗口:
+20260831 19:47:32 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:32 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:37 |INFO| 找到主窗口:
+20260831 19:47:37 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:37 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:39 |INFO| 找到目标的位置(1440, 954)
+20260831 19:47:39 |INFO| 找到主窗口:
+20260831 19:47:39 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:39 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:41 |INFO| 找到主窗口:
+20260831 19:47:41 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:41 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:43 |INFO| 找到主窗口:
+20260831 19:47:43 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:43 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:44 |INFO| 找到主窗口:
+20260831 19:47:44 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:44 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:46 |INFO| 找到主窗口:
+20260831 19:47:46 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:46 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:48 |INFO| 找到主窗口:
+20260831 19:47:48 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:48 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:49 |INFO| 找到主窗口:
+20260831 19:47:49 |INFO|   标题: {main_window_info['title']}
+20260831 19:47:49 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:47:52 |INFO| 找到目标的位置(2290, 490)
+20260831 19:48:05 |INFO| 找到主窗口:
+20260831 19:48:05 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:05 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:07 |INFO| 找到目标的位置(2290, 490)
+20260831 19:48:07 |INFO| 找到主窗口:
+20260831 19:48:07 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:07 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:09 |INFO| 找到主窗口:
+20260831 19:48:09 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:09 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:09 |INFO| 找到目标的位置(2082, 942)
+20260831 19:48:09 |INFO| 找到主窗口:
+20260831 19:48:09 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:09 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:10 |INFO| 找到目标的位置(2082, 942)
+20260831 19:48:10 |INFO| 找到主窗口:
+20260831 19:48:10 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:10 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:12 |INFO| 找到主窗口:
+20260831 19:48:12 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:12 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:13 |INFO| 找到目标的位置(1670, 1419)
+20260831 19:48:13 |INFO| 找到主窗口:
+20260831 19:48:13 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:13 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:15 |INFO| 找到主窗口:
+20260831 19:48:15 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:15 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:15 |INFO| 找到目标的位置(1646, 1142)
+20260831 19:48:15 |INFO| 找到主窗口:
+20260831 19:48:15 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:15 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:17 |INFO| 找到主窗口:
+20260831 19:48:17 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:17 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:19 |INFO| 找到主窗口:
+20260831 19:48:19 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:19 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:19 |INFO| 找到目标的位置(1445, 574)
+20260831 19:48:19 |INFO| 找到主窗口:
+20260831 19:48:19 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:19 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:20 |INFO| 找到目标的位置(1445, 574)
+20260831 19:48:20 |INFO| 找到主窗口:
+20260831 19:48:20 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:20 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:21 |INFO| 找到目标的位置(2341, 509)
+20260831 19:48:21 |INFO| 找到主窗口:
+20260831 19:48:21 |INFO|   标题: {main_window_info['title']}
+20260831 19:48:21 |INFO|   尺寸: {main_window_info['width']}x{main_window_info['height']}
+20260831 19:48:22 |INFO| 找到目标的位置(2342, 504)
