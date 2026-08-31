@@ -1,4 +1,3 @@
-import os
 import time
 import pyautogui
 from pathlib import Path
@@ -9,9 +8,7 @@ from module.common.Capture import screen_capture as sc
 from DailyTaskAnalyse import daily_task_analyse as task_analyse
 import module.interface.InterfaceManager as interface
 
-from module.common.AutoOpen import OpenOrClose
 
-game = OpenOrClose()
 pos = GetPosition()
 
 assets_path = Path(__file__).resolve().parent.parent.parent.joinpath("assets")
@@ -31,10 +28,13 @@ def entrust():
     interface.wait_and_click(task_img_path.joinpath("entrust.png"))
 
     # 尝试领取奖励
-    if interface.wait_and_click(task_img_path.joinpath("re_award.png"), timeout=3):
+    if interface.wait_until(task_img_path.joinpath("re_award.png"), timeout=3):
+        interface.wait_and_click(task_img_path.joinpath("re_award.png"), timeout=3)
         time.sleep(0.5)  # 短暂等待动画
+        pyautogui.click()
     else:
         print("委托派遣尚未完成或已领取")
+        return
 
     # 退出委托界面
     interface.wait_and_click(task_img_path.joinpath("exit.png"))
@@ -51,12 +51,14 @@ def once_mix():
 
     interface.wait_and_click(task_img_path.joinpath("mix.png"))
     interface.wait_and_click(task_img_path.joinpath("mix_button.png"))
-    interface.wait_and_click(task_img_path.joinpath("affirm.png"))
+
+    interface.wait_and_click(task_img_path.joinpath("affirm.png"),timeout=60)
+    print("合成失败")
 
     # 等待合成完成（可等待成功标志，如"合成成功"图标）
     if interface.wait_until(task_img_path.joinpath("mix_success.png"), timeout=8):
         print("✅ 合成成功")
-        pyautogui.click()  # 关闭成功弹窗
+        interface.wait_and_click(task_img_path.joinpath("mix_success.png"), timeout=8)
     else:
         print("⚠️ 合成状态未知")
 
@@ -89,10 +91,19 @@ def re_award():
     if interface.wait_until(task_img_path.joinpath("daily_task.png"), timeout=5):
 
         # 循环领取直到没有可领取的
-        while interface.wait_and_click(task_img_path.joinpath("dt_re_award.png"), timeout=1.5, interval=0.5):
-            time.sleep(0.3)
 
-        interface.wait_and_click(task_img_path.joinpath("re_gift.png"), timeout=3)
+        while True :
+            if interface.wait_until(task_img_path.joinpath("dt_re_award.png"), timeout=1.5, interval=0.5):
+                print("检测到有待领取的奖励")
+                interface.wait_and_click(task_img_path.joinpath("dt_re_award.png"), timeout=1.5, interval=0.5)
+                time.sleep(0.3)
+            else:
+                break
+
+    if interface.wait_until(task_img_path.joinpath("re_gift.png"), timeout=3):
+            interface.wait_and_click(task_img_path.joinpath("re_gift.png"), timeout=3)
+            time.sleep(1)
+            pyautogui.click()
 
     interface.wait_and_click(task_img_path.joinpath("exit.png"))
     print("每日实训任务完成")
@@ -123,6 +134,8 @@ def observe_task():
     #返回到主界面
     interface.wait_and_click(task_img_path.joinpath("exit.png"))
     res = []
+    if len(tasks)==0:
+        return []
     for i in range(len(tasks)):
         res.append(tasks[i]["id"])
     return res
@@ -143,8 +156,12 @@ def run_task(id:int):
 
 
 def start_daily_task():
+
     if interface.wait_until(assets_path.joinpath("images","common","in_main.png"),timeout=2):
         tasks_ids = observe_task()
+        if len(tasks_ids)==0:
+            print("所有任务已完成")
+            return
         try:
             for task_id in tasks_ids:
                 if task_id in daily_task_dict:
@@ -156,10 +173,13 @@ def start_daily_task():
             print("执行任务出错，任务结束")
 
 if __name__ == '__main__':
-        time.sleep(3)
-        # game.login()
-        # start_daily_task()
-        # take_photo()
-        # once_mix()
-        # re_award()
-        # observe_task()
+    # time.sleep(3)
+    # game.auto_open()
+    # game.auto_open()
+    # game.login()
+    time.sleep(3)
+    start_daily_task()
+    # interface.wait_and_click(task_img_path.joinpath("affirm.png"))
+    # once_mix()
+    # take_photo()
+    # observe_task()

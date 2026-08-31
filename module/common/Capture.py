@@ -41,7 +41,7 @@ class WindowPositionManager:
 
             # 更新数据
             existing_data['last_window_position'] = position_data
-            print(existing_data)
+            # print(existing_data)
             # 保存到文件
             with open(self.config_file, 'w', encoding='utf-8') as f:
                 json.dump(existing_data, f, indent=4, ensure_ascii=False)
@@ -169,7 +169,7 @@ def capture_window_screenshot(hwnd: int, save_path: Optional[str] = None):
         # 保存图片
         if save_path:
             screenshot.save(save_path)
-            print(f"截图已保存到: {save_path}")
+            # print(f"截图已保存到: {save_path}")
 
 
     except Exception as e:
@@ -239,9 +239,9 @@ def get_starrail_main_window(save_position: bool = True, compare_position: bool 
     win32gui.EnumWindows(enum_callback, None)
 
     if main_window_info:
-        print(f"\n找到主窗口:")
-        print(f"  标题: {main_window_info['title']}")
-        print(f"  尺寸: {main_window_info['width']}x{main_window_info['height']}")
+        log.info("找到主窗口:")
+        log.info("  标题: {main_window_info['title']}")
+        log.info("  尺寸: {main_window_info['width']}x{main_window_info['height']}")
 
         # 保存窗口位置到locate.json
         if save_position:
@@ -303,4 +303,4 @@ if __name__ == "__main__":
     # 截图并保存（会自动保存窗口位置）
     timestamp = int(time.time())
     save_path = f"starrail_screenshot_{timestamp}.png"
-
+    screen_capture(save_path)

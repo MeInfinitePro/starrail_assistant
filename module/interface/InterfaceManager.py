@@ -3,9 +3,9 @@ from typing import Optional, Tuple
 from pathlib import Path
 import pyautogui
 
-from module.common.AutoOpen import OpenOrClose
 from module.common.Locate import GetPosition
-
+from utils.log.Log import Log
+log = Log()
 
 
 pos = GetPosition()
@@ -25,6 +25,7 @@ def wait_until(image_key: str,
         try:
             pos_target = pos.get_target_pos(target_path=image_key)
             if pos_target is not None:
+                log.info(f"找到目标的位置{pos_target}")
                 return pos_target
         except Exception:
             pass
